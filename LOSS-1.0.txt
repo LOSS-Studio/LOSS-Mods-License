@@ -1,0 +1,671 @@
+LOSS MODS LICENSE 1.0 — LOSS-1.0
+30 décembre 2026 / 30 December 2026
+
+============================================================
+VERSION FRANÇAISE — TEXTE DE RÉFÉRENCE
+============================================================
+
+1. TITULAIRE ET CHAMP D'APPLICATION
+
+Copyright © 2026 LOSS. LOSS est le pseudonyme du titulaire des droits. Tous droits réservés, sauf ceux expressément accordés
+par la présente licence et ceux reconnus par la loi applicable.
+
+La licence s'applique uniquement aux versions de mods Factorio dont le
+titulaire, désigné ci-après « LOSS », a expressément indiqué qu'elles sont
+soumises à LOSS Mods License 1.0 (LOSS-1.0). Elle couvre uniquement le code,
+les graphismes, les textes et autres éléments sur lesquels LOSS détient
+les droits nécessaires pour accorder les autorisations prévues, ci-après
+les « éléments LOSS ».
+
+Elle ne remplace ni ne restreint les licences de composants tiers, les
+droits de Wube Software Ltd. (« Wube »), ni les permissions antérieures
+valablement accordées. Les mentions et licences tierces applicables
+doivent être conservées. En cas de portage d'un mod tiers, la licence
+d'origine demeure applicable à son contenu.
+
+2. DÉFINITIONS
+
+« Version officielle » : version du mod publiée ou expressément
+désignée comme officielle par LOSS.
+
+« Portail officiel » : le portail des mods Factorio, actuellement
+https://mods.factorio.com/, ou son successeur officiel exploité ou désigné
+par Wube.
+
+« Configuration prise en charge » : installation légitime de Factorio
+avec le jeu de base, les DLC officiels et dépendances obligatoires dans
+les combinaisons expressément prises en charge par le mod, sans autre
+mod tiers ni modification non officielle.
+
+« Portage communautaire » : version non officielle dérivée d'une
+version officielle couverte par la présente licence et modifiée selon
+les articles 9 à 12 afin de restaurer ou maintenir sa compatibilité.
+
+« Fonction essentielle » : fonction nécessaire à l’usage principal documenté du mod, appréciée d’après sa présentation, sa documentation et son fonctionnement antérieur dans la configuration concernée.
+
+« Successeur officiel » : version du même projet que LOSS désigne publiquement comme remplaçante, même sous un autre identifiant. Le changement de nom seul ne rétablit pas la compatibilité.
+
+3. UTILISATION GRATUITE
+
+LOSS accorde une autorisation non exclusive, gratuite et mondiale,
+sous réserve du droit applicable et des conditions de la présente licence,
+de télécharger le mod auprès d'une source officielle autorisée,
+de l'installer, de le stocker, de l'exécuter et de l'utiliser pour jouer
+à Factorio, en solo et en multijoueur.
+
+L'installation et l'utilisation sur un serveur de jeu, y compris un
+serveur loué auprès d'un hébergeur, sont autorisées. Les copies techniques
+nécessaires à cette utilisation sont permises, sans autoriser la mise
+à disposition du fichier du mod comme téléchargement indépendant.
+
+Les captures d'écran, guides, vidéos et diffusions en direct montrant
+l'utilisation normale du mod sont autorisés, même lorsqu'ils sont
+monétisés, sous réserve des droits et règles de Wube et des tiers.
+
+L’hébergeur peut réaliser pour le compte du joueur les copies techniques nécessaires au service, y compris les sauvegardes. Ces permissions s’étendent aux éléments LOSS des portages légalement publiés.
+
+4. MODIFICATIONS PRIVÉES ET DROITS LÉGAUX
+
+L'utilisateur peut consulter les éléments LOSS et les modifier pour
+son usage strictement privé. Il peut conserver les copies nécessaires
+à cet usage. Cette permission n'autorise ni le partage de la version
+modifiée ni sa publication, même gratuitement, sans une autorisation
+distincte ou l'application de la clause de portage communautaire.
+
+L’utilisateur peut également reprendre et adapter des éléments LOSS dans un autre projet strictement personnel, privé et non commercial. Cette permission ne couvre ni le partage avec des tiers ni la publication du projet contenant ces éléments.
+
+La présente licence ne limite aucun droit impératif reconnu par la loi,
+notamment les copies de sauvegarde nécessaires, l'observation, l'étude,
+les tests, la correction d'erreurs et les actes d'interopérabilité,
+dans les conditions légales applicables.
+
+Les restrictions de partage s’entendent sous réserve des exceptions légales et des articles 3 et 8 à 13. Les droits de correction et d’interopérabilité ne valent pas, à eux seuls, autorisation générale de publier une copie modifiée.
+
+5. REDISTRIBUTION ET PUBLICATION
+
+Sauf dans les cas expressément prévus par la présente licence, il est
+interdit de reproduire des éléments LOSS aux fins de redistribution,
+de publier ou partager le fichier du mod, qu'il soit intact ou modifié,
+ou de l'intégrer à une archive distribuée par un tiers, sans autorisation
+préalable et écrite de LOSS.
+
+Cette restriction couvre notamment les sites de téléchargement, dépôts
+publics, forums, services d'hébergement de fichiers et messageries.
+Elle n'interdit pas de partager un lien vers la publication officielle,
+ni de créer un modpack qui déclare le mod comme dépendance sans
+redistribuer les éléments LOSS.
+
+Les transmissions techniques nécessaires à la distribution officielle
+et à la synchronisation native autorisée de Factorio relèvent des
+articles 3 et 8.
+
+Les liens vers les fiches des portages légalement publiés sur le portail officiel sont également permis.
+
+6. RÉUTILISATION ET EXPLOITATION COMMERCIALE
+
+Sauf droit impératif ou autorisation expresse prévue par cette licence,
+la réutilisation des éléments LOSS dans d'autres projets, en dehors notamment du cas privé prévu à l’article 4, est soumise
+à l'autorisation préalable et écrite de LOSS.
+
+Il est interdit de vendre, de louer, de placer derrière un accès payant
+ou d'exploiter commercialement le mod ou un portage en tant que produit,
+ainsi que de facturer spécifiquement son téléchargement ou son accès.
+Les usages autorisés à l'article 3, dont l'hébergement de serveurs
+et les contenus audiovisuels monétisés, ne constituent pas une
+violation de cette restriction du seul fait de leur caractère payant
+ou monétisé.
+
+Les dons volontaires sans contrepartie ni accès privilégié sont permis. Toute prestation rémunérée de développement, de correction ou de maintenance d’un portage utilisant les éléments LOSS est interdite. Aucun financement conditionné à la réalisation d’un portage, d’une mise à jour ou d’une fonctionnalité de ce portage n’est autorisé. Cette interdiction s’applique également aux autorisations distinctes prévues à l’article 13, sous réserve du droit impératif.
+
+7. MODS INDÉPENDANTS ET CONTRIBUTIONS
+
+La licence n'interdit pas de créer des mods indépendants offrant des
+fonctionnalités similaires ou compatibles, ni de développer des
+extensions et intégrations qui ne reproduisent pas illicitement les
+éléments LOSS. Elle ne revendique aucun monopole sur les idées,
+les fonctionnalités, les mécanismes du jeu ou les interfaces non
+protégées.
+
+Les développeurs peuvent créer et publier sans attendre le délai de l’article 9 des mods complémentaires et des correctifs indépendants. Ils peuvent déclarer le mod LOSS comme dépendance et, par les mécanismes de Factorio, modifier ses prototypes au chargement, notamment pour adapter les recettes, les technologies, l’équilibrage ou la compatibilité. Le joueur installe alors le mod LOSS séparément.
+
+Cette autorisation ne couvre ni la redistribution d’éléments LOSS ni la diffusion de l’archive LOSS, même si seules ses métadonnées ont changé. Le complément ne doit pas être présenté comme officiel ou approuvé par LOSS sans son accord. La publication d’un portage incorporant des éléments LOSS demeure régie par les articles 9 à 13.
+
+Les signalements de bugs et suggestions sont bienvenus. LOSS n'est
+tenu d'accepter aucune contribution ni d'y donner suite. Une contribution
+externe contenant du code, des graphismes ou d'autres éléments protégés
+ne sera intégrée qu'après vérification raisonnable de sa provenance et
+autorisation écrite suffisante pour les usages prévus, y compris le cas
+échéant la maintenance et la distribution selon la présente licence.
+Aucune cession automatique des droits du contributeur n'est présumée.
+
+L’autorisation doit couvrir, selon les usages prévus, la reproduction, l’adaptation, la traduction, les portages, la maintenance, la distribution, le maintien des archives et les droits à accorder à Wube. Un changement de licence sur ces apports exige les droits correspondants.
+
+8. DISTRIBUTION OFFICIELLE ET WUBE
+
+La présente licence ne restreint pas les autorisations valablement
+accordées à Wube en vertu des conditions du portail officiel et de
+son service de distribution. Elle permet les téléchargements et
+la synchronisation de mods effectués par les mécanismes officiels.
+
+Les ressources de Factorio restent soumises aux droits de Wube.
+Aucune autorisation distincte de réutiliser ces ressources n'est
+accordée par LOSS.
+
+Chaque déposant doit disposer des droits nécessaires pour autoriser Wube à exploiter le service conformément aux conditions du portail, y compris pour les contributions et composants tiers.
+
+9. INCOMPATIBILITÉ ET DÉLAI DE CONTINUITÉ
+
+Une incompatibilité admissible existe lorsqu'une version officielle
+du mod couverte par cette licence, précédemment fonctionnelle dans
+une configuration prise en charge, ne peut plus être chargée ou exécutée
+normalement, ou ne permet plus d'exercer une fonctionnalité essentielle,
+en conséquence d'une mise à jour officiellement stable de Factorio
+ou d'un DLC officiel pris en charge.
+
+Un défaut esthétique, une simple préférence d'équilibrage, une
+demande de nouvelle fonctionnalité, un conflit avec un autre mod
+facultatif, une mauvaise configuration ou une version expérimentale
+ne constituent pas, à eux seuls, une incompatibilité admissible.
+
+Le délai débute à la date de mise à disposition officielle sur la
+branche stable de la première version qui provoque cette incompatibilité,
+et non à la date de la dernière mise à jour de LOSS. Si cette version
+avait d'abord été expérimentale, seule sa date de passage en stable
+est retenue. L'incompatibilité doit pouvoir être démontrée depuis
+cette date dans une configuration prise en charge.
+
+Le délai est de douze mois calendaires complets et continus. Une
+nouvelle version stable qui laisse subsister l'incompatibilité ne
+réinitialise pas le délai. La possibilité de revenir à une ancienne
+version du jeu ne l'interrompt pas non plus.
+
+Si une version officielle de LOSS, une mise à jour du jeu ou une
+autre correction officielle rétablit effectivement la compatibilité
+avec la branche stable dans la configuration concernée, le délai
+prend fin. Toute incompatibilité admissible nouvelle déclenche un
+nouveau délai complet de douze mois.
+
+Le délai s’apprécie séparément pour chaque configuration. Il ne court pas tant qu’une version officielle accessible ou un successeur officiel y assure les fonctions essentielles. La seule obsolescence d’une ancienne archive ne suffit pas.
+
+Le calcul se fait en UTC, de l’instant de mise à disposition stable au même instant douze mois plus tard, le dernier jour du mois si le jour correspondant n’existe pas. Si seule la date de départ est vérifiable, le calcul commence à 00 h 00 UTC le lendemain. À l’échéance, l’incompatibilité doit encore subsister. L’article 12 régit le rétablissement après ouverture du droit.
+
+10. AUTORISATION CONDITIONNELLE DE PORTAGE
+
+Après douze mois d'incompatibilité admissible continue, LOSS accorde,
+sans nécessité d'une nouvelle approbation, une autorisation non exclusive,
+gratuite et limitée de reproduire et modifier les éléments LOSS de la
+version officielle concernée, et de publier le portage correspondant
+sur le portail officiel uniquement, aux conditions des articles 10 à 12.
+
+Cette autorisation vise uniquement les adaptations, migrations et
+corrections de bugs nécessaires à la compatibilité et au fonctionnement
+prévu du mod. Elle ne permet pas de transformer le projet en une variante
+fonctionnelle indépendante, d'ajouter de nouvelles fonctionnalités,
+de modifier arbitrairement l'équilibrage ou de réutiliser les éléments
+LOSS dans d'autres projets.
+
+Les ajustements indispensables pour préserver le comportement prévu
+peuvent être effectués, à condition d'être justifiés et documentés.
+
+L'autorisation ne porte que sur les droits effectivement détenus
+par LOSS et ne dispense pas de respecter les droits des tiers.
+Elle ne transfère ni la propriété du mod ni les droits de LOSS.
+
+Cette autorisation mondiale est ouverte à plusieurs porteurs indépendants. Pendant sa durée, les participants qui en respectent les conditions peuvent partager en privé les seules copies nécessaires au travail commun, dans un espace à accès restreint. Aucun dépôt public contenant des éléments LOSS n’est autorisé hors du portail officiel.
+
+11. OBLIGATIONS DU PORTEUR COMMUNAUTAIRE
+
+Avant toute publication, le porteur doit :
+
+a) documenter la date de la version stable initialement incompatible,
+   les versions du mod et du jeu testées, une procédure reproductible
+   et les éléments établissant la continuité de l'incompatibilité ;
+
+b) tenter raisonnablement de joindre LOSS par les moyens de contact
+   officiels disponibles, notamment la discussion du mod ou le profil
+   du portail, et conserver une trace datée de cette démarche.
+   Aucune réponse ni approbation n'est requise si toutes les conditions
+   sont satisfaites ; aucun délai d'attente additionnel n'est imposé ;
+
+c) utiliser un identifiant et un titre distincts, indiquer clairement
+   le caractère non officiel du portage et ne pas créer de confusion
+   avec l'identité LOSS ;
+
+d) créditer LOSS et les contributeurs concernés, conserver les mentions
+   de droits et renvoyer vers la publication officielle d'origine ;
+
+e) inclure le texte de la présente licence et les licences tierces
+   applicables ; identifier la version originale utilisée et les
+   modifications apportées dans la documentation ou le changelog ;
+
+f) accorder sur ses propres modifications les autorisations nécessaires
+   pour que les joueurs puissent légalement utiliser le portage et
+   que ses versions déjà publiées puissent continuer à être distribuées
+   dans les conditions de l'article 12 ; il peut conserver ses droits
+   d'auteur sur ses apports ;
+
+g) ne pas accorder sur les éléments LOSS davantage de droits que ceux
+   prévus ici, ne pas commercialiser le portage et respecter les
+   conditions du portail officiel.
+
+Le porteur ne reçoit aucun droit d'agir au nom de LOSS. LOSS ne reçoit
+pas automatiquement la propriété ni le droit d'intégrer les apports du
+porteur à ses versions officielles.
+
+Si aucun canal officiel n’est utilisable, le porteur documente ses recherches datées. Avant chaque publication, il vérifie que le droit est toujours ouvert et obtient pour les apports tiers les droits nécessaires aux usages de l’article 3, à la publication, aux permissions de Wube et au maintien des archives prévu à l’article 12. Il conserve les preuves et distingue les licences applicables. Une reprise des apports par LOSS ou par un autre porteur exige une autorisation suffisante.
+
+Les preuves de contact, d'autorisation et de provenance peuvent être conservées de manière privée. Leur conservation n'impose pas la publication de données personnelles, de correspondances privées ou de documents confidentiels.
+
+12. RETOUR À LA MAINTENANCE OFFICIELLE
+
+Pour chaque configuration, l’autorisation de maintenance collective et de publication de nouvelles archives de l’article 10 prend fin pour l’avenir dès qu’une version officielle accessible ou un successeur officiel assure de nouveau les fonctions essentielles sur la branche stable, que la correction provienne de LOSS, de Wube ou d’une autre mise à jour officielle. Pour une configuration restant incompatible, seules restent autorisées les adaptations nécessaires à celle-ci, y compris les adaptations communes indispensables.
+
+Une annonce ou une promesse ne suffit pas. Seul le rétablissement effectif de la compatibilité dans les conditions ci-dessus compte, même s’il résulte uniquement d’un changement de métadonnées.
+
+Pour la configuration rétablie et sous réserve des adaptations communes indispensables mentionnées ci-dessus, la publication de nouvelles archives
+modifiées du portage utilisant des éléments LOSS nécessite l'autorisation
+écrite de LOSS, sauf nouveau droit déclenché conformément aux articles 9 à 11.
+Les modifications strictement privées et les droits impératifs de la
+loi restent inchangés.
+
+Les versions communautaires légalement publiées avant ce rétablissement
+peuvent rester disponibles à l'identique sur le portail officiel.
+Leur téléchargement officiel et leur utilisation restent autorisés ;
+cette permission de distribution des archives déjà publiées survit à
+la fin du droit de maintenance communautaire. La fiche du portage peut
+être actualisée pour informer les joueurs de son statut, sans publier
+de nouvelle archive modifiée.
+
+Cette disposition ne garantit pas la disponibilité permanente d'une
+archive par Wube et ne limite pas ses droits sur le portail. Elle ne
+rend pas rétroactivement illicites les actes antérieurs autorisés.
+Les droits résultant d'une autorisation écrite distincte restent régis
+par cette autorisation.
+
+Le maintien à l’identique couvre la publication existante. Toute nouvelle mise en ligne par le porteur, même à contenu identique, requiert un droit de publication en vigueur. Les opérations techniques de Wube restent réservées.
+
+La fin de l'autorisation de maintenance communautaire n'interdit pas la conservation privée des copies et documents nécessaires à l'archivage, à la justification des actes antérieurement autorisés et au respect des obligations légales, sans autoriser une nouvelle diffusion.
+
+13. ABANDON VOLONTAIRE ET AUTORISATIONS DISTINCTES
+
+LOSS peut, par une déclaration explicite et documentée, autoriser
+immédiatement une reprise avant l'expiration du délai ou accorder des
+droits plus étendus, y compris le développement de nouvelles fonctionnalités
+ou la distribution sous une autre licence, pour les éléments dont LOSS
+détient les droits nécessaires.
+
+La seule inactivité, l'absence de réponse ou une annonce générale
+d'arrêt ne vaut pas autorisation élargie. Les droits supplémentaires
+et leurs conditions doivent être expressément définis.
+
+14. GARANTIES, PRÉCAUTIONS, MAINTENANCE ET RESPONSABILITÉ
+
+14.1 — Fourniture du mod
+LOSS fournit gratuitement le mod en l’état. Dans les limites permises par la loi, LOSS ne garantit ni un fonctionnement continu ou exempt de défauts, ni la sécurité, les performances, la compatibilité ou l’adéquation à un usage particulier.
+
+14.2 — Risques
+L’installation, l’utilisation, la modification, la mise à jour ou le retrait du mod peuvent entraîner des erreurs, plantages, conflits avec le jeu, ses extensions ou d’autres mods, pertes ou corruptions de sauvegardes, pertes de progression, disparition ou modification d’objets et de bâtiments, ralentissements, désynchronisations multijoueurs, interruptions de serveurs ou difficultés de migration et de restauration. Un test réussi dans une configuration ne garantit pas les autres.
+
+14.3 — Précautions
+Avant chaque changement, LOSS recommande aux joueurs et aux administrateurs de conserver une copie indépendante et restaurable de la partie, de noter les versions du jeu, des extensions et des mods, puis de tester sur une copie de la carte. En cas d’anomalie, éviter d’écraser la dernière sauvegarde saine. Ces recommandations ne conditionnent pas les droits légaux des utilisateurs.
+
+Le retour à une version antérieure du mod ne garantit pas la restauration d'une sauvegarde déjà modifiée par une version plus récente.
+
+14.4 — Maintenance
+Sous réserve des obligations légales et des droits déjà accordés, LOSS peut modifier l’équilibrage et les fonctionnalités, suspendre la distribution ou arrêter la maintenance. LOSS ne promet aucune durée de disponibilité ou d’assistance, aucun délai de réponse ou de correction, ni aucune mise à jour future.
+
+14.5 — Limitation
+Sous réserve de l’article 14.7 et dans la seule mesure permise par la loi applicable, LOSS exclut sa responsabilité pour les dommages liés aux opérations visées à l’article 14.2 ou à l’impossibilité d’utiliser le mod, notamment les pertes de données, de progression ou de temps, les frais de restauration, les interruptions de service et les pertes financières.
+
+14.6 — Versions de tiers
+Autoriser une modification ou un portage ne signifie pas que LOSS l’a testé, approuvé ou certifié. LOSS ne garantit pas les modifications de tiers. Chaque intervenant reste soumis aux responsabilités qui lui incombent légalement pour ses propres actes.
+
+14.7 — Limites impératives
+Aucune clause ne limite une responsabilité lorsque la loi l’interdit. Sont notamment réservées la faute intentionnelle de LOSS ou des personnes dont LOSS répond, les fautes de ces personnes ou de LOSS causant une atteinte à la vie ou à l’intégrité physique, et la faute lourde lorsque son exclusion est interdite. Aucune exclusion ne peut vider le contrat de sa substance. Les protections impératives des consommateurs demeurent applicables.
+
+15. DROIT APPLICABLE, MAINTIEN DES CLAUSES ET LANGUE
+
+LOSS rend le texte applicable accessible sur la fiche de publication et dans chaque archive. L’exercice des permissions accordées uniquement par cette licence est soumis à leurs conditions. Les droits indépendants de ces permissions demeurent inchangés.
+
+Sous réserve des dispositions impératives et des règles de conflit
+applicables, la présente licence est régie par le droit belge. Elle
+ne prive pas un utilisateur des protections légales impératives dont
+il bénéficie ni des juridictions légalement compétentes.
+
+Si une disposition est invalide ou inapplicable, les autres dispositions
+restent applicables dans la mesure permise par la loi.
+
+Chaque version du mod reste soumise à la licence valablement applicable
+à cette version. Une modification ultérieure de la licence ne retire
+pas rétroactivement les droits déjà valablement accordés.
+
+La version française constitue le texte de référence en cas de divergence
+avec la traduction anglaise, sous réserve du droit impératif applicable.
+
+============================================================
+ENGLISH VERSION — TRANSLATION
+============================================================
+
+1. RIGHTS HOLDER AND SCOPE
+
+Copyright © 2026 LOSS. LOSS is the rights holder’s pseudonym. All rights reserved except as expressly granted
+by this license or recognized by applicable law.
+
+This license applies only to releases of Factorio mods expressly
+identified by their rights holder, hereafter “LOSS”, as being governed
+by LOSS Mods License 1.0 (LOSS-1.0). It covers only the code, graphics,
+text and other material for which LOSS holds the rights necessary to
+grant the permissions set out herein, hereafter “LOSS Material”.
+
+It does not replace or restrict third-party component licenses,
+the rights of Wube Software Ltd. (“Wube”), or permissions previously
+and validly granted. Applicable third-party notices and licenses
+must be retained. Where a third-party mod is ported, its original
+license continues to apply to its content.
+
+2. DEFINITIONS
+
+“Official Release”: a release of the mod published or expressly
+designated as official by LOSS.
+
+“Official Portal”: the Factorio Mod Portal, currently
+https://mods.factorio.com/, or its official successor operated or
+designated by Wube.
+
+“Supported Configuration”: a legitimate installation of Factorio
+with the base game, official DLC and required dependencies in combinations
+expressly supported by the mod, without other third-party mods or
+unofficial modifications.
+
+“Community Port”: an unofficial version derived from an Official
+Release covered by this license and modified pursuant to sections
+9–12 to restore or maintain compatibility.
+
+“Essential Function”: a function necessary for the mod’s documented primary use, assessed from its description, documentation and prior operation in the affected configuration.
+
+“Official Successor”: a release of the same project publicly designated by LOSS as its replacement, even under a different identifier. Renaming alone does not restore compatibility.
+
+3. FREE USE
+
+LOSS grants a non-exclusive, royalty-free, worldwide permission,
+subject to applicable law and this license, to download the mod from
+an authorized official source, install, store, run and use it to play
+Factorio in single-player and multiplayer games.
+
+Installation and use on a game server, including a server rented
+from a hosting provider, are permitted. Technical copies necessary
+for such use are permitted, without authorizing the provision of
+the mod file as a separate download.
+
+Screenshots, guides, videos and live streams showing ordinary use of
+the mod are permitted, including monetized content, subject to the
+rights and rules of Wube and third parties.
+
+The host may make technical copies necessary to provide the service on the player’s behalf, including backups. These permissions extend to LOSS Material in lawfully published Community Ports.
+
+4. PRIVATE MODIFICATIONS AND STATUTORY RIGHTS
+
+Users may inspect LOSS Material and modify it for strictly private
+use. They may retain copies necessary for that use. This permission
+does not authorize sharing or publishing the modified version, even
+free of charge, without separate permission or qualification under
+the community port provision.
+
+Users may also reuse and adapt LOSS Material in another strictly personal, private, non-commercial project. This permission does not cover sharing the project containing that material with third parties or publishing it.
+
+This license does not restrict any mandatory statutory rights,
+including necessary backup copies, observation, study, testing,
+error correction and interoperability acts, under the applicable
+legal conditions.
+
+Sharing restrictions are subject to statutory exceptions and sections 3 and 8–13. Error correction and interoperability rights alone do not grant general permission to publish a modified copy.
+
+5. REDISTRIBUTION AND PUBLICATION
+
+Except as expressly provided by this license, reproduction of LOSS
+Material for redistribution, publication or sharing of the mod file,
+whether unchanged or modified, or inclusion in an archive distributed
+by a third party, is prohibited without LOSS's prior written permission.
+
+This restriction covers download sites, public repositories, forums,
+file hosting services and messaging services, among other channels.
+It does not prohibit sharing a link to the Official Release or
+creating a modpack that declares the mod as a dependency without
+redistributing LOSS Material.
+
+Technical transmissions necessary for official distribution and
+authorized native Factorio mod synchronization are covered by
+sections 3 and 8.
+
+Links to listings of lawfully published Community Ports on the Official Portal are also permitted.
+
+6. REUSE AND COMMERCIAL EXPLOITATION
+
+Except for mandatory statutory rights or permission expressly granted
+by this license, reuse of LOSS Material in other projects, except in particular for private reuse under section 4, requires
+LOSS's prior written permission.
+
+Selling, renting, placing behind a paywall or commercially exploiting
+the mod or a Community Port as a product, or charging specifically
+for its download or access, is prohibited. Uses permitted under
+section 3, including server hosting and monetized audiovisual content,
+do not violate this restriction merely because they are paid or
+monetized.
+
+Voluntary donations without consideration or privileged access are permitted. Paid development, correction or maintenance services for a port using LOSS Material are prohibited. No funding conditional on delivering a port, an update or a feature of that port is permitted. This prohibition also applies to separate permissions under section 13, subject to mandatory law.
+
+7. INDEPENDENT MODS AND CONTRIBUTIONS
+
+This license does not prohibit creating independent mods offering
+similar or compatible functionality, or developing extensions and
+integrations that do not unlawfully reproduce LOSS Material. It
+claims no monopoly over ideas, functionality, game mechanics or
+unprotected interfaces.
+
+Developers may create and publish independent add-ons and fixes without waiting for the period in section 9 to expire. They may declare the LOSS mod as a dependency and use Factorio’s mechanisms to modify its prototypes at load time, including to adjust recipes, technologies, balance or compatibility. In that case, players install the LOSS mod separately.
+
+This permission does not cover redistribution of LOSS Material or distribution of the LOSS archive, even if only its metadata has changed. An add-on must not be presented as official or endorsed by LOSS without its consent. Publication of a port incorporating LOSS Material remains subject to sections 9–13.
+
+Bug reports and suggestions are welcome. LOSS is not required to
+accept or act on any contribution. External contributions containing
+code, graphics or other protected material will be incorporated only
+after reasonable verification of their provenance and sufficient
+written authorization for their intended uses, including, where
+applicable, maintenance and distribution under this license.
+No automatic assignment of the contributor's rights is presumed.
+
+As applicable to the intended uses, permission must cover reproduction, adaptation, translation, ports, maintenance, distribution, continued archive availability and the rights to be granted to Wube. Relicensing such contributions requires the corresponding rights.
+
+8. OFFICIAL DISTRIBUTION AND WUBE
+
+This license does not restrict permissions validly granted to Wube
+under the terms of the Official Portal and its distribution service.
+It permits downloads and mod synchronization through official
+mechanisms.
+
+Factorio assets remain subject to Wube's rights. LOSS grants no
+separate permission to reuse those assets.
+
+Each uploader must hold the rights required to enable Wube to operate the service under the portal terms, including for contributions and third-party components.
+
+9. INCOMPATIBILITY AND CONTINUITY PERIOD
+
+A qualifying incompatibility exists when an Official Release covered
+by this license, previously functional in a Supported Configuration,
+can no longer be loaded or run normally, or can no longer perform
+an essential function, as a result of an officially stable update
+to Factorio or a supported official DLC.
+
+A cosmetic defect, a mere balancing preference, a request for a new
+feature, a conflict with another optional mod, an incorrect
+configuration or an experimental release does not, by itself,
+constitute a qualifying incompatibility.
+
+The period starts on the date on which the first release causing
+the incompatibility becomes officially available on the stable
+branch, not the date of LOSS's last update. If that release was
+first experimental, only its stable release date counts. The
+incompatibility must be demonstrable from that date in a Supported
+Configuration.
+
+The period is twelve full and continuous calendar months. A subsequent
+stable release that leaves the incompatibility unresolved does not
+restart the period. The ability to revert to an older game release
+does not interrupt it either.
+
+If an Official Release, game update or other official fix actually
+restores compatibility with the stable branch in the affected
+configuration, the period ends. Any new qualifying incompatibility
+starts a new full twelve-month period.
+
+The period is assessed separately for each configuration. It does not run while an available Official Release or Official Successor provides its Essential Functions in that configuration. Obsolescence of an older archive alone is insufficient.
+
+Time is measured in UTC from stable availability to the corresponding time twelve months later, using the last day of the month if the corresponding day does not exist. If only the starting date can be verified, time runs from 00:00 UTC the following day. The incompatibility must still exist at expiry. Section 12 governs restoration after permission takes effect.
+
+10. CONDITIONAL COMMUNITY PORT PERMISSION
+
+After twelve months of continuous qualifying incompatibility, LOSS
+grants, without requiring further approval, a non-exclusive,
+royalty-free and limited permission to reproduce and modify
+LOSS Material from the affected Official Release and to publish the
+resulting Community Port on the Official Portal only, subject to
+sections 10–12.
+
+This permission covers only adaptations, migrations and bug fixes
+necessary for compatibility and the intended functioning of the
+mod. It does not permit turning the project into an independent
+functional variant, adding new features, arbitrarily changing
+balancing or reusing LOSS Material in other projects.
+
+Adjustments indispensable to preserving intended behavior may be
+made provided they are justified and documented.
+
+This permission covers only rights actually held by LOSS and does
+not relieve the maintainer of the obligation to respect third-party
+rights. It transfers neither ownership of the mod nor LOSS's rights.
+
+This worldwide permission is available to multiple independent maintainers. While it applies, participants who comply with its conditions may privately share only the copies necessary for collaboration in a restricted workspace. No public repository containing LOSS Material is permitted outside the Official Portal.
+
+11. COMMUNITY MAINTAINER OBLIGATIONS
+
+Before any publication, the maintainer must:
+
+a) document the date of the initially incompatible stable release,
+   the tested game and mod versions, reproducible steps and evidence
+   of continuous incompatibility;
+
+b) make a reasonable attempt to contact LOSS using available official
+   contact channels, including the mod discussion or portal profile,
+   and retain a dated record of the attempt. No reply or approval
+   is required if all conditions are met; no additional waiting
+   period is imposed;
+
+c) use a distinct identifier and title, clearly identify the port
+   as unofficial and avoid confusion with the LOSS identity;
+
+d) credit LOSS and the relevant contributors, preserve rights
+   notices and link to the original Official Release;
+
+e) include this license and applicable third-party licenses; identify
+   the original version used and the changes made in the documentation
+   or changelog;
+
+f) grant permissions over their own modifications necessary for users
+   to lawfully use the port and for its already published versions
+   to continue being distributed under section 12; the maintainer
+   may retain copyright in their contributions;
+
+g) grant no broader rights over LOSS Material than those provided
+   herein, refrain from commercially exploiting the port and comply
+   with the Official Portal's terms.
+
+The maintainer has no authority to act on behalf of LOSS. LOSS does
+not automatically acquire ownership of, or permission to incorporate,
+the maintainer's contributions into its Official Releases.
+
+If no official channel is usable, the maintainer documents dated attempts to locate one. Before each release, the maintainer checks that permission remains in force and obtains rights in third-party contributions sufficient for the uses in section 3, publication, Wube’s permissions and continued archive availability under section 12. The maintainer retains evidence and identifies the applicable licenses. Reuse by LOSS or another maintainer requires sufficient permission.
+
+Evidence of contact, authorization and provenance may be retained privately. Keeping such evidence does not require the publication of personal data, private correspondence or confidential documents.
+
+12. RESUMPTION OF OFFICIAL MAINTENANCE
+
+For each configuration, permission under section 10 for collaborative maintenance and publication of new archives ends prospectively once an available Official Release or Official Successor again provides the Essential Functions on the stable branch, whether through a release by LOSS, a fix by Wube or another official update. For a configuration that remains incompatible, only adaptations necessary for that configuration remain authorized, including indispensable shared changes.
+
+An announcement or promise is insufficient. Only actual restoration of compatibility under the conditions above counts, even if it results solely from a metadata change.
+
+For the restored configuration, subject to the indispensable shared changes mentioned above, publishing new modified Community Port
+archives using LOSS Material requires LOSS's written permission,
+unless a new permission is triggered under sections 9–11. Strictly private
+modifications and mandatory statutory rights remain unaffected.
+
+Community Port releases lawfully published before that restoration
+may remain available unchanged on the Official Portal. Official
+downloads and use remain permitted; this permission to distribute
+already published archives survives the end of the community
+maintenance permission. The port's listing may be updated to inform
+users of its status without publishing a new modified archive.
+
+This provision does not guarantee permanent availability of an
+archive from Wube or restrict Wube's rights over the portal. It does
+not retroactively render previously authorized acts unlawful.
+Rights arising from separate written permission remain governed
+by that permission.
+
+Continued availability covers the existing listing and unchanged release. Any new upload by the maintainer, even of identical content, requires current publication permission. Wube’s technical operations remain unaffected.
+
+The termination of community maintenance permission does not prohibit private retention of copies and records necessary for archiving, documenting previously authorized activities or complying with legal obligations, without permitting further distribution.
+
+13. VOLUNTARY DISCONTINUATION AND SEPARATE PERMISSIONS
+
+Through an express and documented statement, LOSS may immediately
+authorize a port before the period expires or grant broader rights,
+including development of new features or distribution under a
+different license, for material for which LOSS holds the necessary
+rights.
+
+Mere inactivity, failure to reply or a general discontinuation
+announcement does not constitute broader permission. Additional
+rights and their conditions must be expressly defined.
+
+14. WARRANTIES, PRECAUTIONS, MAINTENANCE AND LIABILITY
+
+14.1 — Provision of the mod
+LOSS provides the mod free of charge and as is. To the extent permitted by law, LOSS does not warrant continuous or defect-free operation, security, performance, compatibility or fitness for a particular purpose.
+
+14.2 — Risks
+Installing, using, modifying, updating or removing the mod may cause errors, crashes, conflicts with the game, its expansions or other mods, lost or corrupted saves, lost progress, missing or altered items and buildings, slowdowns, multiplayer desynchronization, server downtime or migration and recovery issues. Successful testing in one configuration does not guarantee success in others.
+
+14.3 — Precautions
+Before each change, LOSS recommends that players and administrators keep an independent, restorable backup, record game, expansion and mod versions, and test on a copy of the map. If problems occur, avoid overwriting the last known good save. Users’ statutory rights do not depend on compliance with these recommendations.
+
+Reverting to an earlier version of the mod does not guarantee recovery of a saved game already modified by a later release.
+
+14.4 — Maintenance
+Subject to legal obligations and rights already granted, LOSS may change balancing and features, suspend distribution or end maintenance. LOSS promises no period of availability or support, no response or repair deadline and no future updates.
+
+14.5 — Limitation
+Subject to section 14.7 and only to the extent permitted by applicable law, LOSS excludes liability for damage arising from the activities listed in section 14.2 or inability to use the mod, including loss of data, progress or time, recovery costs, service interruptions and financial losses.
+
+14.6 — Third-party releases
+Permission for a modification or port does not mean that LOSS tested, endorsed or certified it. LOSS does not warrant third-party modifications. Each participant remains subject to their legal responsibilities for their own acts.
+
+14.7 — Mandatory limits
+No provision limits liability where prohibited by law. This includes intentional fault by LOSS or anyone for whom LOSS is responsible, fault by any such person or LOSS causing harm to life or physical integrity, and gross negligence where its exclusion is prohibited. No exclusion may deprive the contract of its substance. Mandatory consumer protections remain applicable.
+
+15. GOVERNING LAW, SEVERABILITY AND LANGUAGE
+
+LOSS makes the applicable text available on the release page and in each archive. Permissions granted solely by this license are subject to their stated conditions. Rights independent of those permissions remain unaffected.
+
+Subject to mandatory provisions and applicable conflict-of-law
+rules, this license is governed by Belgian law. It does not deprive
+users of mandatory statutory protections or legally competent courts.
+
+If a provision is invalid or unenforceable, the remaining provisions
+continue to apply to the extent permitted by law.
+
+Each mod release remains governed by the license validly applicable
+to that release. A subsequent change of license does not retroactively
+withdraw rights already validly granted.
+
+The French version is the reference text in case of discrepancy with
+the English translation, subject to applicable mandatory law.
